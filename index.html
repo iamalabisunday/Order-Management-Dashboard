@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <h1>📦 Order Management</h1>
+      <div class="header-actions">
+        <input type="text" class="search-box" placeholder="Search orders..." />
+        <button class="btn">+ New Order</button>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Order List -->
+      <main class="order-list">
+        <!-- Filters -->
+        <div class="filters">
+          <div class="filter-group">
+            <span class="filter-label">Status:</span>
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Shipped</button>
+            <button class="filter-btn">Pending</button>
+            <button class="filter-btn">Cancelled</button>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">|</span>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">Sort by:</span>
+            <button class="filter-btn btn-secondary">Date (Newest)</button>
+          </div>
+        </div>
+
+        <!-- Order Cards -->
+        <div class="order-card">
+          <div class="order-info">
+            <div class="order-field">
+              <span class="order-field-label">Order ID</span>
+              <span class="order-field-value">#ORD-001243</span>
+              <span class="order-field-subtext">Created 2 days ago</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Customer</span>
+              <span class="order-field-value">Sarah Johnson</span>
+              <span class="order-field-subtext">sarah.j@email.com</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Amount</span>
+              <span class="order-field-value">$2,450.00</span>
+              <span class="order-field-subtext">12 items</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Status</span>
+              <span class="status-badge status-shipped">Shipped</span>
+              <span class="order-field-subtext">Track: FDX-9847</span>
+            </div>
+          </div>
+          <div class="order-actions">
+            <button class="action-btn" title="View">👁️</button>
+            <button class="action-btn" title="Edit">✏️</button>
+            <button class="action-btn" title="More">⋯</button>
+          </div>
+        </div>
+
+        <div class="order-card">
+          <div class="order-info">
+            <div class="order-field">
+              <span class="order-field-label">Order ID</span>
+              <span class="order-field-value">#ORD-001242</span>
+              <span class="order-field-subtext">Created 1 day ago</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Customer</span>
+              <span class="order-field-value">Michael Chen</span>
+              <span class="order-field-subtext">m.chen@company.com</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Amount</span>
+              <span class="order-field-value">$1,890.50</span>
+              <span class="order-field-subtext">8 items</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Status</span>
+              <span class="status-badge status-pending">Pending</span>
+              <span class="order-field-subtext">Processing...</span>
+            </div>
+          </div>
+          <div class="order-actions">
+            <button class="action-btn" title="View">👁️</button>
+            <button class="action-btn" title="Edit">✏️</button>
+            <button class="action-btn" title="More">⋯</button>
+          </div>
+        </div>
+
+        <div class="order-card">
+          <div class="order-info">
+            <div class="order-field">
+              <span class="order-field-label">Order ID</span>
+              <span class="order-field-value">#ORD-001241</span>
+              <span class="order-field-subtext">Created 4 days ago</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Customer</span>
+              <span class="order-field-value">Emily Rodriguez</span>
+              <span class="order-field-subtext">emily.r@email.com</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Amount</span>
+              <span class="order-field-value">$3,125.75</span>
+              <span class="order-field-subtext">15 items</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Status</span>
+              <span class="status-badge status-shipped">Shipped</span>
+              <span class="order-field-subtext">Track: UPS-5621</span>
+            </div>
+          </div>
+          <div class="order-actions">
+            <button class="action-btn" title="View">👁️</button>
+            <button class="action-btn" title="Edit">✏️</button>
+            <button class="action-btn" title="More">⋯</button>
+          </div>
+        </div>
+
+        <div class="order-card">
+          <div class="order-info">
+            <div class="order-field">
+              <span class="order-field-label">Order ID</span>
+              <span class="order-field-value">#ORD-001240</span>
+              <span class="order-field-subtext">Created 5 days ago</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Customer</span>
+              <span class="order-field-value">James Wilson</span>
+              <span class="order-field-subtext">james.w@email.com</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Amount</span>
+              <span class="order-field-value">$890.00</span>
+              <span class="order-field-subtext">5 items</span>
+            </div>
+            <div class="order-field">
+              <span class="order-field-label">Status</span>
+              <span class="status-badge status-cancelled">Cancelled</span>
+              <span class="order-field-subtext">Refunded</span>
+            </div>
+          </div>
+          <div class="order-actions">
+            <button class="action-btn" title="View">👁️</button>
+            <button class="action-btn" title="Edit">✏️</button>
+            <button class="action-btn" title="More">⋯</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <!-- Customer Info -->
+        <div class="sidebar-card">
+          <div class="sidebar-title">Selected Customer</div>
+          <div class="customer-info">
+            <div class="customer-name">Sarah Johnson</div>
+            <div class="customer-field">
+              <span class="customer-label">Email</span>
+              <span class="customer-value">sarah.j@email.com</span>
+            </div>
+            <div class="customer-field">
+              <span class="customer-label">Phone</span>
+              <span class="customer-value">+1 (555) 234-5678</span>
+            </div>
+            <div class="customer-field">
+              <span class="customer-label">Location</span>
+              <span class="customer-value">San Francisco, CA</span>
+            </div>
+            <div class="customer-field">
+              <span class="customer-label">Customer Since</span>
+              <span class="customer-value">March 15, 2023</span>
+            </div>
+            <div class="customer-field">
+              <span class="customer-label">Membership</span>
+              <span class="customer-value" style="color: var(--status-shipped)"
+                >★ Premium</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="sidebar-card">
+          <div class="sidebar-title">Customer Stats</div>
+          <div class="stats">
+            <div class="stat-item">
+              <div class="stat-value">24</div>
+              <div class="stat-label">Total Orders</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">$18.5K</div>
+              <div class="stat-label">Lifetime Value</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Activity -->
+        <div class="sidebar-card">
+          <div class="sidebar-title">Recent Activity</div>
+          <div class="activity-list">
+            <div class="activity-item">
+              Order #ORD-001243 shipped
+              <span class="activity-time">2 hours ago</span>
+            </div>
+            <div class="activity-item">
+              Payment received - $2,450.00
+              <span class="activity-time">1 day ago</span>
+            </div>
+            <div class="activity-item">
+              Order created by customer
+              <span class="activity-time">2 days ago</span>
+            </div>
+            <div class="activity-item">
+              Customer profile updated
+              <span class="activity-time">1 week ago</span>
+            </div>
+            <div class="activity-item">
+              Newsletter signup confirmed
+              <span class="activity-time">2 weeks ago</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="sidebar-card">
+          <div class="sidebar-title">Quick Actions</div>
+          <div style="display: flex; flex-direction: column; gap: 0.75rem">
+            <button class="btn" style="width: 100%">Send Email</button>
+            <button class="btn btn-secondary" style="width: 100%">
+              Generate Invoice
+            </button>
+            <button class="btn btn-secondary" style="width: 100%">
+              View All Orders
+            </button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
